@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slate – Project-based online courses</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <a class="brand" href="#top">
+    <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#f2b134"/><path d="M8 19c3 3 9 2 9-1s-9-2-9-6 6-4 10-2" stroke="#123b34" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+    Slate
+  </a>
+  <nav aria-label="Primary">
+    <ul>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#stories">Student stories</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <h1>Learn a skill in six weeks, one project at a time.</h1>
+    <p>Short, mentor-reviewed courses where every week ends with something you can show an employer.</p>
+    <a class="btn" href="#courses">Browse courses</a>
+  </section>
+
+  <section id="courses">
+    <h2>Pick a course</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="images/course-web.svg" alt="Web Development course: code brackets on a green background" width="600" height="360">
+        <h3>Web Development</h3>
+        <ul><li>6 weeks, self-paced</li><li>HTML, CSS and JavaScript</li><li>12 portfolio projects</li></ul>
+        <a class="btn" href="#contact">Enrol in Web</a>
+      </article>
+      <article class="card">
+        <img src="images/course-data.svg" alt="Data Analysis course: a bright circle on a blue background" width="600" height="360">
+        <h3>Data Analysis</h3>
+        <ul><li>6 weeks, self-paced</li><li>Excel, SQL and Python</li><li>8 real datasets</li></ul>
+        <a class="btn" href="#contact">Enrol in Data</a>
+      </article>
+      <article class="card">
+        <img src="images/course-design.svg" alt="UI Design course: a gold circle on a plum background" width="600" height="360">
+        <h3>UI Design</h3>
+        <ul><li>5 weeks, self-paced</li><li>Layout, colour and type</li><li>4 app case studies</li></ul>
+        <a class="btn" href="#contact">Enrol in Design</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="alt" id="stories">
+    <h2>Student stories</h2>
+    <div class="grid">
+      <figure class="card">
+        <blockquote><p>I shipped my first site in week two. By week six I had an internship offer.</p></blockquote>
+        <figcaption>Aarav, Web Development</figcaption>
+      </figure>
+      <figure class="card">
+        <blockquote><p>The mentor feedback on my SQL projects was faster and clearer than any lecture.</p></blockquote>
+        <figcaption>Meera, Data Analysis</figcaption>
+      </figure>
+      <figure class="card">
+        <blockquote><p>Four case studies gave me a portfolio I was proud to send out.</p></blockquote>
+        <figcaption>Kabir, UI Design</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2>Pricing</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Free</h3>
+        <p class="price">₹0</p>
+        <ul><li>First week of any course</li><li>Community forum</li></ul>
+        <a class="btn" href="#contact">Start free</a>
+      </article>
+      <article class="card featured">
+        <h3>Pro</h3>
+        <p class="price">₹799<small>/month</small></p>
+        <ul><li>All courses</li><li>Mentor project reviews</li><li>Completion certificate</li></ul>
+        <a class="btn" href="#contact">Go Pro</a>
+      </article>
+      <article class="card">
+        <h3>Team</h3>
+        <p class="price">₹2,499<small>/month</small></p>
+        <ul><li>Up to 10 learners</li><li>Progress dashboard</li><li>Priority support</li></ul>
+        <a class="btn" href="#contact">Contact us</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <h2>Ask us anything</h2>
+    <div class="contact">
+      <form action="#" method="post">
+        <label for="name">Full name
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+        </label>
+        <label for="email">Email
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        </label>
+        <label for="course">Course
+          <select id="course" name="course" required>
+            <option value="">Choose a course</option>
+            <option>Web Development</option>
+            <option>Data Analysis</option>
+            <option>UI Design</option>
+          </select>
+        </label>
+        <label for="message">Message
+          <textarea id="message" name="message" rows="4" placeholder="What do you want to learn?" required></textarea>
+        </label>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+      <aside>
+        <h3>Not sure where to start?</h3>
+        <p>Tell us your goal and a mentor will suggest a course within one working day.</p>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>© 2026 Slate. All rights reserved.</p>
+  <a href="mailto:hello@slate.example">hello@slate.example</a>
+  <ul class="social">
+    <li><a href="#" aria-label="Slate on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a1 1 0 011 1v16a1 1 0 01-1 1H4a1 1 0 01-1-1V4a1 1 0 011-1zm3 6v9h2.5V9H7zm1.2-3.5a1.4 1.4 0 100 2.8 1.4 1.4 0 000-2.8zM11 9v9h2.5v-4.6c0-1.2.6-1.9 1.6-1.9s1.4.7 1.4 1.8V18H19v-5.2c0-2.2-1.2-3.9-3.2-3.9-1.1 0-1.9.5-2.3 1.2V9H11z"/></svg></a></li>
+    <li><a href="#" aria-label="Slate on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 00-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 002.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 001.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 001.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5 3-5 3z"/></svg></a></li>
+  </ul>
+</footer>
+</body>
+</html>
